@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#14532d"/>
+  <text x="70" y="140" fill="#fff" font-family="Georgia, serif" font-size="48">Nisabcalc</text>
+  <text x="70" y="210" fill="#fff" font-family="Georgia, serif" font-size="24">Islam</text>
+  <text x="70" y="280" fill="#fff" font-family="Georgia, serif" font-size="20">Nisabcalc totals zakatable wealth for one hawl, the nisab you used, and the am</text>
+  <rect x="720" y="60" width="480" height="600" rx="36" fill="#0f172a"/>
+  <rect x="760" y="160" width="400" height="110" rx="16" fill="#fff"/><text x="784" y="200" fill="#64748b" font-family="Georgia, serif" font-size="16">Hawl</text><text x="784" y="238" fill="#0f172a" font-family="Georgia, serif" font-size="22">Hawl 1</text><rect x="760" y="284" width="400" height="110" rx="16" fill="#fff"/><text x="784" y="324" fill="#64748b" font-family="Georgia, serif" font-size="16">Due</text><text x="784" y="362" fill="#0f172a" font-family="Georgia, serif" font-size="22">2026-12-03</text><rect x="760" y="408" width="400" height="110" rx="16" fill="#fff"/><text x="784" y="448" fill="#64748b" font-family="Georgia, serif" font-size="16">Zakatable wealth</text><text x="784" y="486" fill="#0f172a" font-family="Georgia, serif" font-size="22">54.50</text><rect x="760" y="532" width="400" height="110" rx="16" fill="#fff"/><text x="784" y="572" fill="#64748b" font-family="Georgia, serif" font-size="16">Nisab used</text><text x="784" y="610" fill="#0f172a" font-family="Georgia, serif" font-size="22">72.50</text>
+</svg>

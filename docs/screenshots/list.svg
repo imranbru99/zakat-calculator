@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#e7e5e4"/>
+  <text x="70" y="100" fill="#1c1917" font-family="Georgia, serif" font-size="40">Nisabcalc</text>
+  <rect x="70" y="180" width="350" height="460" rx="18" fill="#fff"/><text x="94" y="240" fill="#14532d" font-family="Georgia, serif" font-size="22">Hawl</text><text x="94" y="320" fill="#0f172a" font-family="Georgia, serif" font-size="22">Hawl 1 · 2026-12-02 · 18.50</text><rect x="470" y="180" width="350" height="460" rx="18" fill="#fff"/><text x="494" y="240" fill="#14532d" font-family="Georgia, serif" font-size="22">Due</text><text x="494" y="320" fill="#0f172a" font-family="Georgia, serif" font-size="22">Hawl 2 · 2026-12-03 · 36.50</text><rect x="870" y="180" width="350" height="460" rx="18" fill="#fff"/><text x="894" y="240" fill="#14532d" font-family="Georgia, serif" font-size="22">Zakatable wealth</text><text x="894" y="320" fill="#0f172a" font-family="Georgia, serif" font-size="22">Hawl 3 · 2026-12-04 · 54.50</text>
+</svg>
